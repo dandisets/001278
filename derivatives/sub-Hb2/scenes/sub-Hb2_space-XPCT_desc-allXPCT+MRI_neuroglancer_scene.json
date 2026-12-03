@@ -1,0 +1,477 @@
+{
+  "title": "Hb2 HiP-CT and MRI scans",
+  "dimensions": {
+    "x": [
+      0.000015731999999999998,
+      "m"
+    ],
+    "y": [
+      0.000015731999999999998,
+      "m"
+    ],
+    "z": [
+      0.000015731999999999998,
+      "m"
+    ]
+  },
+  "position": [
+    4145.29931640625,
+    2539.0322265625,
+    2354.90869140625
+  ],
+  "crossSectionScale": 20.085536923187675,
+  "projectionScale": 16384,
+  "layers": [
+    {
+      "type": "image",
+      "source": "https://dandiarchive.s3.amazonaws.com/zarr/53e4e1bf-d6a7-4346-9fc8-e500aad10b33/|zarr3:",
+      "tab": "source",
+      "shaderControls": {
+        "normalized": {
+          "range": [
+            27597,
+            30136
+          ],
+          "window": [
+            26957,
+            30776
+          ]
+        }
+      },
+      "name": "whole hemi"
+    },
+    {
+      "type": "image",
+      "source": {
+        "url": "https://dandiarchive.s3.amazonaws.com/zarr/715f7747-f166-4204-958f-051e0413ad80/|zarr3:",
+        "transform": {
+          "matrix": [
+            [
+              0.9985135827052805,
+              0.0544741142378511,
+              0.0017877446871564337,
+              2539.783414285009
+            ],
+            [
+              -0.05447123064719999,
+              0.9985140199194427,
+              -0.0016239015040229244,
+              1901.9260059178243
+            ],
+            [
+              -0.001873548730203385,
+              0.0015241070555502714,
+              0.9999970834521662,
+              4497.915641214305
+            ]
+          ],
+          "outputDimensions": {
+            "x": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "y": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "z": [
+              0.000015731999999999998,
+              "m"
+            ]
+          }
+        }
+      },
+      "tab": "source",
+      "shader": "#uicontrol invlerp normalized\nvoid main() {\n  int val = int(getDataValue().value);\n  if(val == 0) discard;\n  emitGrayscale(normalized());\n}\n",
+      "shaderControls": {
+        "normalized": {
+          "range": [
+            7320,
+            9816
+          ],
+          "window": [
+            6691,
+            10445
+          ]
+        }
+      },
+      "name": "hemi zoom1",
+      "visible": false
+    },
+    {
+      "type": "image",
+      "source": {
+        "url": "https://dandiarchive.s3.amazonaws.com/zarr/64909400-ee3f-4693-a8f6-eb2a579e3099/|zarr3:",
+        "transform": {
+          "matrix": [
+            [
+              0.9985275724257334,
+              0.05422125887230021,
+              0.0016559564832013857,
+              3372.2828057416577
+            ],
+            [
+              -0.05421883151292354,
+              0.9985279847148906,
+              -0.0014771765608660142,
+              2265.286488786837
+            ],
+            [
+              -0.0017336132626534363,
+              0.0013852174998103144,
+              0.999997537875736,
+              4274.992947171679
+            ]
+          ],
+          "outputDimensions": {
+            "x": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "y": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "z": [
+              0.000015731999999999998,
+              "m"
+            ]
+          }
+        }
+      },
+      "tab": "source",
+      "opacity": 1,
+      "shader": "#uicontrol invlerp normalized\nvoid main() {\n  int val = int(getDataValue().value);\n  if(val == 0) discard;\n  emitGrayscale(normalized());\n}\n",
+      "shaderControls": {
+        "normalized": {
+          "range": [
+            11791,
+            14703
+          ],
+          "window": [
+            11057,
+            15437
+          ]
+        }
+      },
+      "name": "hemi zoom2",
+      "visible": false
+    },
+    {
+      "type": "image",
+      "source": {
+        "url": "https://dandiarchive.s3.amazonaws.com/zarr/7e64a099-6009-4f57-a4d3-ac44140ea944/|zarr3:",
+        "transform": {
+          "matrix": [
+            [
+              0.9320169039601527,
+              -0.432143797380959,
+              -0.080569265672737,
+              4157.852551357976
+            ],
+            [
+              -0.4424194692372081,
+              -0.9323262978002189,
+              -0.06954486167722783,
+              5573.097854736564
+            ],
+            [
+              0.0404922121050712,
+              -0.09895290471001617,
+              1.0185650828820494,
+              3675.216402525378
+            ]
+          ],
+          "outputDimensions": {
+            "x": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "y": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "z": [
+              0.000015731999999999998,
+              "m"
+            ]
+          }
+        }
+      },
+      "tab": "source",
+      "opacity": 1,
+      "shader": "#uicontrol invlerp normalized\nvoid main() {\n  int val = int(getDataValue().value);\n  if(val == 0) discard;\n  emitGrayscale(normalized());\n}\n",
+      "shaderControls": {
+        "normalized": {
+          "range": [
+            7200,
+            12799
+          ],
+          "window": [
+            0,
+            16024
+          ]
+        }
+      },
+      "crossSectionRenderScale": 0.0625,
+      "name": "whole chunk",
+      "visible": false
+    },
+    {
+      "type": "image",
+      "source": {
+        "url": "https://dandiarchive.s3.amazonaws.com/zarr/195c78a3-5265-45bc-8498-a4eed79ece06/|zarr3:",
+        "transform": {
+          "matrix": [
+            [
+              0.931215759204189,
+              -0.4291935762676087,
+              -0.1025926963956728,
+              4027.3233099069466
+            ],
+            [
+              -0.443911803523149,
+              -0.9275121924252447,
+              -0.11165681220167499,
+              3031.8262879014173
+            ],
+            [
+              0.04257375990742448,
+              -0.1460793512585456,
+              1.0127953508786731,
+              4749.337248191386
+            ]
+          ],
+          "outputDimensions": {
+            "x": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "y": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "z": [
+              0.000015731999999999998,
+              "m"
+            ]
+          }
+        }
+      },
+      "tab": "source",
+      "opacity": 1,
+      "shader": "#uicontrol invlerp normalized\nvoid main() {\n  int val = int(getDataValue().value);\n  if(val == 0) discard;\n  emitGrayscale(normalized());\n}\n",
+      "shaderControls": {
+        "normalized": {
+          "range": [
+            38678,
+            41457
+          ],
+          "window": [
+            37627,
+            42335
+          ]
+        }
+      },
+      "name": "chunk zoom1 (lowres)",
+      "visible": false
+    },
+    {
+      "type": "image",
+      "source": {
+        "url": "https://dandiarchive.s3.amazonaws.com/zarr/15a42361-c331-4755-95b8-133d8872857b/|zarr3:",
+        "transform": {
+          "matrix": [
+            [
+              0.9292341934066949,
+              -0.43676007452065174,
+              -0.0875193039384547,
+              4015.1605257662864
+            ],
+            [
+              -0.4480437103515058,
+              -0.9290698481634538,
+              -0.07674536444432345,
+              2916.4790846734
+            ],
+            [
+              0.0430999339816426,
+              -0.1086064147372704,
+              1.017473914666573,
+              4988.291292473875
+            ]
+          ],
+          "outputDimensions": {
+            "x": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "y": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "z": [
+              0.000015731999999999998,
+              "m"
+            ]
+          }
+        }
+      },
+      "tab": "rendering",
+      "opacity": 1,
+      "shader": "#uicontrol invlerp normalized\nvoid main() {\n  int val = int(getDataValue().value);\n  if(val == 0) discard;\n  emitGrayscale(normalized());\n}\n",
+      "shaderControls": {
+        "normalized": {
+          "range": [
+            20491,
+            41071
+          ],
+          "window": [
+            11411,
+            47040
+          ]
+        }
+      },
+      "crossSectionRenderScale": 0.0625,
+      "name": "chunk zoom1"
+    },
+    {
+      "type": "image",
+      "source": {
+        "url": "https://dandiarchive.s3.amazonaws.com/zarr/fe9be330-f9b3-4f71-aaec-12e29186a4a3/|zarr3:",
+        "transform": {
+          "matrix": [
+            [
+              0.9312734802688476,
+              -0.4290731281084694,
+              -0.1025725749725971,
+              3972.1450786322284
+            ],
+            [
+              -0.4438190469954699,
+              -0.9274753299035158,
+              -0.11232972028851988,
+              2413.8562150542393
+            ],
+            [
+              0.04228789998267298,
+              -0.14667002956767314,
+              1.012721956214982,
+              5472.67371999645
+            ]
+          ],
+          "outputDimensions": {
+            "x": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "y": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "z": [
+              0.000015731999999999998,
+              "m"
+            ]
+          }
+        }
+      },
+      "tab": "annotations",
+      "opacity": 0.78,
+      "shaderControls": {
+        "normalized": {
+          "range": [
+            16912,
+            30876
+          ],
+          "window": [
+            13394,
+            34394
+          ]
+        }
+      },
+      "name": "chunk zoom2"
+    },
+    {
+      "type": "image",
+      "source": {
+        "url": "https://dandiarchive.s3.amazonaws.com/zarr/c32285e9-b86e-45bf-a303-eaa1ba1f08e9/|zarr3:",
+        "transform": {
+          "matrix": [
+            [
+              0.9307186548559141,
+              -0.4337572142930145,
+              -0.08667549829859786,
+              5143.712831002168
+            ],
+            [
+              -0.4449825119256995,
+              -0.9304861007020081,
+              -0.07739496492903933,
+              3457.657760774179
+            ],
+            [
+              0.04242313185199629,
+              -0.10868762512786814,
+              1.01749368680408,
+              4948.313901241671
+            ]
+          ],
+          "outputDimensions": {
+            "x": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "y": [
+              0.000015731999999999998,
+              "m"
+            ],
+            "z": [
+              0.000015731999999999998,
+              "m"
+            ]
+          }
+        }
+      },
+      "tab": "source",
+      "opacity": 0,
+      "shaderControls": {
+        "normalized": {
+          "range": [
+            8513,
+            12630
+          ],
+          "window": [
+            0,
+            14221
+          ]
+        }
+      },
+      "name": "chunk zoom3"
+    },
+    {
+      "type": "image",
+      "source": "https://dandiarchive.s3.amazonaws.com/blobs/eda/c6a/edac6a16-ef19-4739-baf0-ad40fe40e699|gzip:|nifti:",
+      "tab": "source",
+      "name": "diffusion MRI b-ratio"
+    }
+  ],
+  "showSlices": false,
+  "gpuMemoryLimit": 100000000000,
+  "systemMemoryLimit": 200000000000,
+  "selectedLayer": {
+    "visible": true,
+    "layer": "edac6a16-ef19-4739-baf0-ad40fe40e699"
+  },
+  "crossSectionBackgroundColor": "#000000",
+  "layout": "4panel-alt",
+  "settingsPanel": {
+    "visible": true
+  },
+  "toolPalettes": {
+    "Controls": {
+      "row": 2,
+      "query": "type:opacity"
+    }
+  }
+}
